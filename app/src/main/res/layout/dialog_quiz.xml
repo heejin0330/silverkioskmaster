@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="@dimen/spacing_large"
+    android:background="@drawable/dialog_background">
+
+    <TextView
+        android:id="@+id/quizTitleTextView"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="✨건강 상식 퀴즈✨"
+        android:textSize="@dimen/font_size_large"
+        android:textStyle="bold"
+        android:textColor="@color/black"
+        android:gravity="center"
+        android:layout_marginBottom="@dimen/spacing_medium"/>
+
+    <TextView
+        android:id="@+id/quizQuestionTextView"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:minHeight="100dp"
+        android:gravity="center"
+        android:text="물은 하루에 8잔 이상 마시는 것이 건강에 좋다."
+        android:textSize="@dimen/font_size_large"
+        android:textColor="@color/black"
+        android:layout_marginBottom="@dimen/spacing_large"/>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal">
+
+        <Button
+            android:id="@+id/buttonO"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="O"
+            android:textSize="@dimen/font_size_xlarge"
+            android:minHeight="@dimen/button_min_height"
+            android:stateListAnimator="@animator/button_press_animator"
+            android:layout_marginEnd="@dimen/spacing_small"/>
+
+        <Button
+            android:id="@+id/buttonX"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="X"
+            android:textSize="@dimen/font_size_xlarge"
+            android:minHeight="@dimen/button_min_height"
+            android:layout_marginStart="@dimen/spacing_small"/>
+    </LinearLayout>
+
+</LinearLayout>

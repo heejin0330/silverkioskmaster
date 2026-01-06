@@ -10,6 +10,35 @@ object MissionManager {
         Mission(
             level = 1,
             description = "따뜻한 아메리카노 1잔을 주문해 주세요.",
+            itemName = "아메리카노",
+            requiredItem = "americano",
+            requiredOption = "hot"
+        ),
+        Mission(
+            level = 2,
+            description = "시원한 아메리카노 1잔을 주문해 주세요.",
+            itemName = "아메리카노",
+            requiredItem = "americano",
+            requiredOption = "ice"
+        ),
+        Mission(
+            level = 3,
+            description = "따뜻한 아메리카노 1잔을 주문해 주세요.",
+            itemName = "아메리카노",
+            requiredItem = "americano",
+            requiredOption = "hot"
+        ),
+        Mission(
+            level = 4,
+            description = "시원한 아메리카노 1잔을 주문해 주세요.",
+            itemName = "아메리카노",
+            requiredItem = "americano",
+            requiredOption = "ice"
+        ),
+        Mission(
+            level = 5,
+            description = "따뜻한 아메리카노 1잔을 주문해 주세요.",
+            itemName = "아메리카노",
             requiredItem = "americano",
             requiredOption = "hot"
         )

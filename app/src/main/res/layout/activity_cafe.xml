@@ -94,6 +94,7 @@
             android:backgroundTint="#FF6347"
             android:minHeight="60dp"
             android:text="따뜻하게"
+            android:stateListAnimator="@animator/button_press_animator"
             android:textSize="20sp" />
 
         <Button
@@ -105,6 +106,7 @@
             android:backgroundTint="#1E90FF"
             android:minHeight="60dp"
             android:text="시원하게"
+            android:stateListAnimator="@animator/button_press_animator"
             android:textSize="20sp" />
     </LinearLayout>
 
@@ -117,11 +119,27 @@
         android:layout_marginEnd="16dp"
         android:layout_marginBottom="16dp"
         android:minHeight="60dp"
-        android:text="담기"
+        android:stateListAnimator="@animator/button_press_animator"
+        android:text="주문하기"
         android:textSize="24sp"
         app:layout_constraintBottom_toTopOf="@+id/ad_container"
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintStart_toStartOf="parent" />
+
+    <TextView
+        android:id="@+id/selectionTextView"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="16dp"
+        android:textSize="22sp"
+        android:textStyle="bold"
+        android:visibility="gone"
+        app:layout_constraintBottom_toTopOf="@id/addToCartButton"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        tools:text="선택: 따뜻하게"
+        tools:visibility="visible" />
+
 
 
     <!-- 하단 광고 영역 (숨김) -->
@@ -130,7 +148,7 @@
         android:layout_width="0dp"
         android:layout_height="60dp"
         android:background="#DDDDDD"
-        android:visibility="gone"
+        android:visibility="invisible"
         app:layout_constraintBottom_toBottomOf="parent"
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintStart_toStartOf="parent"

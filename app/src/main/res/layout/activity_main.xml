@@ -80,6 +80,7 @@
         android:minHeight="60dp"
         android:text="게임 시작하기"
         android:textSize="24sp"
+        android:stateListAnimator="@animator/button_press_animator"
         app:layout_constraintBottom_toTopOf="@+id/subButtonLayout"
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintStart_toStartOf="parent" />
@@ -117,6 +118,7 @@
             android:layout_weight="1"
             android:text="퀴즈 다시풀기"
             android:layout_marginEnd="8dp"
+            android:stateListAnimator="@animator/button_press_animator"
             android:textSize="20sp" />
 
         <Button
@@ -127,6 +129,7 @@
             android:text="쇼핑(예정)"
             android:enabled="false"
             android:layout_marginStart="8dp"
+            android:stateListAnimator="@animator/button_press_animator"
             android:textSize="20sp" />
     </LinearLayout>
 
@@ -137,7 +140,7 @@
         android:layout_width="0dp"
         android:layout_height="60dp"
         android:background="#DDDDDD"
-        android:visibility="gone"
+        android:visibility="invisible"
         app:layout_constraintBottom_toBottomOf="parent"
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintStart_toStartOf="parent"

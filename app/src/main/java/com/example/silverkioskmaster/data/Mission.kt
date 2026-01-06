@@ -10,6 +10,7 @@ package com.example.silverkioskmaster.data
 data class Mission(
     val level: Int,
     val description: String,
+    val itemName: String,
     val requiredItem: String,
     val requiredOption: String
 )
